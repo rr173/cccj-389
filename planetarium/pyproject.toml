@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planetarium-stitch"
+version = "1.0.0"
+description = "Exact rational geometry solver and HTTP service for projector stitching"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+planetapp = "planetapp.cli:main"
+
+[tool.setuptools]
+packages = ["planetapp"]
